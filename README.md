@@ -9,11 +9,7 @@
 
 
 ## Адреса сервисов
-* http://localhost:6005/ 
-- Страница доступа к каталогу.
-* http://localhost:6006/hc-ui 
-- Страница доступа к проверке состояний служб.
-* http://localhost:9000/ 
-- Portainer
-* http://localhost:5601/
-- Elastic kibana
+* http://localhost:6005/ - Страница доступа к каталогу.
+* http://localhost:6006/hc-ui - Страница доступа к проверке состояний служб.
+* http://localhost:9000/ - Portainer
+* http://localhost:5601/ - Elastic kibana
